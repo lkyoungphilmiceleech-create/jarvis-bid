@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16 18:56:33 KST",
-  "status": "ok",
+  "generated_at": "2026-12-16 19:16:18 KST",
+  "status": "partial",
   "window": {
     "begin": "202612150000",
     "end": "202612152359",
@@ -8,9 +8,51 @@
   },
   "query_stats": {
     "total": 66,
-    "ok": 66,
-    "failed": [],
-    "error_samples": []
+    "ok": 46,
+    "failed": [
+      "물품·기관·콘텐츠진흥원(공고기관)",
+      "물품·기관·국가유산진흥원(공고기관)",
+      "용역·기관·정보통신산업진흥원(공고기관)",
+      "물품·기관·정보통신산업진흥원(공고기관)",
+      "물품·기관·연구개발특구진흥재단(공고기관)",
+      "용역·기관·광주정보문화산업진흥원(공고기관)",
+      "물품·기관·광주정보문화산업진흥원(공고기관)",
+      "용역·기관·서울경제진흥원(공고기관)",
+      "물품·기관·서울경제진흥원(공고기관)",
+      "용역·기관·한국출판문화산업진흥원(공고기관)",
+      "물품·기관·한국출판문화산업진흥원(공고기관)",
+      "용역·기관·창업진흥원(공고기관)",
+      "물품·기관·창업진흥원(공고기관)",
+      "물품·기관·중소벤처기업진흥공단(공고기관)",
+      "용역·기관·경기콘텐츠진흥원(공고기관)",
+      "물품·기관·경기콘텐츠진흥원(공고기관)",
+      "용역·기관·디자인진흥원(공고기관)",
+      "물품·기관·디자인진흥원(공고기관)",
+      "용역·기관·경북창조경제혁신센터(공고기관)",
+      "물품·기관·경북창조경제혁신센터(공고기관)"
+    ],
+    "error_samples": [
+      {
+        "label": "물품·기관·콘텐츠진흥원(공고기관)",
+        "error": "ConnectTimeout: HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /1230000/ad/BidPublicInfoService/getBidPblancListInfoThngPPSSrch?serviceKey=***&numOfRows=100&pageNo=1&type=json&inqryDiv=1&inqryBgnDt=202612150000&inqryEndDt=202612152359&ntceInsttNm=%EC%BD%98%ED%85%"
+      },
+      {
+        "label": "물품·기관·국가유산진흥원(공고기관)",
+        "error": "ConnectTimeout: HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /1230000/ad/BidPublicInfoService/getBidPblancListInfoThngPPSSrch?serviceKey=***&numOfRows=100&pageNo=1&type=json&inqryDiv=1&inqryBgnDt=202612150000&inqryEndDt=202612152359&ntceInsttNm=%EA%B5%AD%EA%B0%"
+      },
+      {
+        "label": "용역·기관·정보통신산업진흥원(공고기관)",
+        "error": "ConnectTimeout: HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /1230000/ad/BidPublicInfoService/getBidPblancListInfoServcPPSSrch?serviceKey=***&numOfRows=100&pageNo=1&type=json&inqryDiv=1&inqryBgnDt=202612150000&inqryEndDt=202612152359&ntceInsttNm=%EC%A0%95%EB%B3"
+      },
+      {
+        "label": "물품·기관·정보통신산업진흥원(공고기관)",
+        "error": "ConnectTimeout: HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /1230000/ad/BidPublicInfoService/getBidPblancListInfoThngPPSSrch?serviceKey=***&numOfRows=100&pageNo=1&type=json&inqryDiv=1&inqryBgnDt=202612150000&inqryEndDt=202612152359&ntceInsttNm=%EC%A0%95%EB%B3%"
+      },
+      {
+        "label": "물품·기관·연구개발특구진흥재단(공고기관)",
+        "error": "ConnectTimeout: HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /1230000/ad/BidPublicInfoService/getBidPblancListInfoThngPPSSrch?serviceKey=***&numOfRows=100&pageNo=1&type=json&inqryDiv=1&inqryBgnDt=202612150000&inqryEndDt=202612152359&ntceInsttNm=%EC%97%B0%EA%B5%"
+      }
+    ]
   },
   "counts": {
     "수집": 22,
